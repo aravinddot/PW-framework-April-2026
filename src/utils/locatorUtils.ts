@@ -1,0 +1,1 @@
+// fetch all table data across framework

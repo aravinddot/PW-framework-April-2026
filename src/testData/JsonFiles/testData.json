@@ -1,0 +1,10 @@
+{
+    "userName": "test@gmail.com",
+    "password": 12345,
+    "rolesPageHeader": ["...", "...", "...."],
+
+    "inputFieldLabels": {
+        "firstName": "First Name",
+        "lastName": "Last Name"
+    }
+}

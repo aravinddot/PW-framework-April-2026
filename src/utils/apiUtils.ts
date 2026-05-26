@@ -1,0 +1,1 @@
+// basic auth or bearer token dynamic functions
