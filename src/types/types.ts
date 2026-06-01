@@ -1,6 +1,6 @@
+import { Page } from "playwright"
 
 
-// export type userData = {
-//     userName: string,
-//     password: string
-// }
+export type LoginFixtures = {
+    pageWithLogin: Page
+}

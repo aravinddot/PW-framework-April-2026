@@ -13,11 +13,19 @@ export class CommonPage {
 
 
 
-    async navigateViaHomePage() {
-        await this.page.getByText('Administrator', { exact: true }).waitFor({ state: 'visible', timeout: 60000 })
-        await this.page.getByText('Administrator', { exact: true }).click()
-        await this.page.getByRole('link', { name: 'Roles' }).waitFor({ state: 'visible', timeout: 60000 })
-        await this.page.getByRole('link', { name: 'Roles' }).click()
+    async navigateViaHomePage(parentMenu: string, childMenu?: string) {
+        await this.page.getByText(parentMenu, { exact: true }).waitFor({ state: 'visible', timeout: 60000 })
+        await this.page.getByText(parentMenu, { exact: true }).click()
+        if (childMenu) {
+            await this.page.getByRole('link', { name: childMenu }).waitFor({ state: 'visible', timeout: 60000 })
+            await this.page.getByRole('link', { name: childMenu }).click()
+        }
+    }
+
+
+    async randomNumber() {
+        const num = Math.floor(Math.random() * 10000)
+        return num
     }
 
 

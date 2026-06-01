@@ -1,0 +1,24 @@
+import {test} from '../src/config/fixture'
+import { UsersPage } from '../src/pages/usersPage'
+
+
+test.describe('Users Page Tests', ()=> {
+
+    let usersPage: UsersPage
+
+    test.beforeEach(async ({pageWithLogin})=> {
+        usersPage = new UsersPage(pageWithLogin)
+    })
+
+
+    test('Verify validation when required fields are empty', async() => {
+        await usersPage.navigateViaHomePage('Administrator', 'Users')
+        await usersPage.validateErrMessage()
+    })
+
+
+
+
+
+
+})
