@@ -1,3 +1,4 @@
 {
-    "homePageUrl": "https://testcms.reco-claims.ca"
+    "homePageUrl": "https://testcms.reco-claims.ca",
+    "claimsPageHeader": ["Claim #", "Address", "Insureds", "Claimants", "Brokerage 1", "File Handler", "Defence Counsel", "Status", "Broker of Record"]
 }

@@ -16,6 +16,12 @@ test.describe('Users Page Tests', ()=> {
         await usersPage.validateErrMessage()
     })
 
+    test('Verify user creation with valid details', async() => {
+        await usersPage.navigateViaHomePage('Administrator', 'Users')
+        await usersPage.createNewUser()
+
+    })
+
 
 
 

@@ -17,4 +17,14 @@ export class ClaimsPage extends CommonPage {
         ]
     }
 
+    async enterInputInSearchField() {
+        await this.page.locator('.rzi-circle-o-notch').waitFor({ state: 'detached', timeout: 60000 })
+        await this.page.getByRole('textbox', { name: 'Search' }).fill('00001')
+        await this.page.getByRole('textbox', { name: 'Search' }).press('Enter')
+        await this.page.locator('.rzi-circle-o-notch').waitFor({ state: 'detached', timeout: 60000 })
+        await this.page.locator('tbody tr td:first-child').first().waitFor({ state: 'visible', timeout: 120000 })
+        const claimsFilteredData = await this.page.locator('tbody tr td:first-child').allInnerTexts()
+        console.log(claimsFilteredData)
+    }
+
 }
